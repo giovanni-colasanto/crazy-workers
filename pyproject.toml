@@ -39,8 +39,8 @@ dev = [
 ]
 
 [project.urls]
-"Homepage" = "https://crazy-workers.com"
-"Documentation" = "https://crazy-workers.com/docs"
+"Homepage" = "https://fastsite.it/crazy-worker"
+"Documentation" = "https://fastsite.it/crazy-worker/docs"
 "Source" = "https://github.com/giovanni-colasanto/crazy-workers"
 "Bug Tracker" = "https://github.com/giovanni-colasanto/crazy-workers/issues"
 "Funding" = "https://github.com/sponsors/giovanni-colasanto"
